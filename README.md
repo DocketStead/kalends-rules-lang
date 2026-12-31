@@ -1,8 +1,8 @@
 # The Kalends rules language
 
-A small language for writing patent deadline rules the way the law states them, `krc`, the compiler that turns them into **rule packs**, and the **rules engine** that computes deadlines from those packs. The engine is the one Kalends, the DocketLab docketing system, computes with.
+A small language for writing patent deadline rules the way the law states them, `krc`, the compiler that turns them into **rule packs**, and the **rules engine** that computes deadlines from those packs. The engine is the one Kalends, the DocketStead docketing system, computes with.
 
-> **Status: early.** The language is described in [`spec/language.md`](spec/language.md). `krc compile`, `krc fmt` and `krc check` work. The first release is v0.1.0. The engine is described in [`spec/engine.md`](spec/engine.md) and lives in [`engine/`](engine/); it moved here from Kalends at version 0.1.0. The user guide is on the DocketLab website: <https://docketlab.github.io/rules-language/>.
+> **Status: early.** The language is described in [`spec/language.md`](spec/language.md). `krc compile`, `krc fmt` and `krc check` work. The first release is v0.1.0. The engine is described in [`spec/engine.md`](spec/engine.md) and lives in [`engine/`](engine/); it moved here from Kalends at version 0.1.0. The user guide is on the DocketStead website: <https://docketstead.github.io/rules-language/>.
 
 ## Why
 
@@ -71,7 +71,7 @@ For colours in your editor, see [`editors/`](editors/README.md) (VS Code and Vim
 | `tools/` | Commit attribution check |
 | [`AGENTS.md`](AGENTS.md) | Rules for contributors, human or agent |
 
-Real rules live in a separate repository, `DocketLab/kalends-rules`.
+Real rules live in a separate repository, `DocketStead/kalends-rules`.
 
 ## Development
 
@@ -84,4 +84,4 @@ cargo test
 
 ## Licence
 
-MIT, see [`LICENSE`](LICENSE), for the compiler and the engine alike. The rule packs the language produces are licensed by their authors. The DocketLab packs are CC-BY-4.0.
+MIT, see [`LICENSE`](LICENSE), for the compiler and the engine alike. The rule packs the language produces are licensed by their authors. The DocketStead packs are CC-BY-4.0.

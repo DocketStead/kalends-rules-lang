@@ -22,7 +22,7 @@ krc check samples/xx-example --runner "uv run --project engine kalends-pack-chec
 Pin an exact commit, never a branch:
 
 ```
-uv add "kalends-engine @ git+https://github.com/DocketLab/kalends-rules-lang@<commit>#subdirectory=engine"
+uv add "kalends-engine @ git+https://github.com/DocketStead/kalends-rules-lang@<commit>#subdirectory=engine"
 ```
 
 A change that can change a result is a recorded decision and a new minor version (engine spec §6).

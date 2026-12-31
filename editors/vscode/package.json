@@ -3,9 +3,9 @@
   "displayName": "Kalends rules language",
   "description": "Syntax colouring for the Kalends rules language (.krl files).",
   "version": "0.1.0",
-  "publisher": "docketlab",
+  "publisher": "docketstead",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/DocketLab/kalends-rules-lang" },
+  "repository": { "type": "git", "url": "https://github.com/DocketStead/kalends-rules-lang" },
   "engines": { "vscode": "^1.75.0" },
   "categories": ["Programming Languages"],
   "contributes": {

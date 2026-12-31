@@ -1,6 +1,6 @@
 " Vim syntax file
 " Language:    Kalends rules language (.krl)
-" Maintainer:  DocketLab, https://github.com/DocketLab/kalends-rules-lang
+" Maintainer:  DocketStead, https://github.com/DocketStead/kalends-rules-lang
 " License:     MIT
 "
 " Follows the lexical rules of spec/language.md §4. Keep the word lists in step with the parser

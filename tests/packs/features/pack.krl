@@ -2,7 +2,7 @@ pack xx-features
   version 1.0.0
   format 1
   jurisdictions XX
-  author "DocketLab"
+  author "DocketStead"
   licence CC-BY-4.0
   published 2026-12-19
   changelog
