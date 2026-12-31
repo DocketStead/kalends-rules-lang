@@ -32,8 +32,8 @@ These follow from the spec's principles (§2) and outrank convenience:
 - **Deterministic output.** Sort by id or name, never by source position or by hash-map order. Same sources, same bytes. The checksum is computed exactly as the engine computes it, and tests hold packs checksummed by the engine itself.
 - **No code in the language.** No loops, functions, macros or includes of anything but `.krl` files.
 - **Errors are for practitioners.** Every error gives file, line and column, explains in plain words, and says what to write instead. Report every error, not only the first.
-- **Fictional examples only.** Samples, tests and documentation use the fictional office *XX* and made-up figures. Real rules, even indicative ones, belong in `DocketLab/kalends-rules`, never here.
-- **Editors follow the parser.** A new keyword is added to the grammars in [`editors/`](editors/) and to the website's copy (`layouts/_markup/render-codeblock-krl.html` in `DocketLab.github.io`) in the same change; `cargo test` fails until the grammars have it (`tests/editors.rs`).
+- **Fictional examples only.** Samples, tests and documentation use the fictional office *XX* and made-up figures. Real rules, even indicative ones, belong in `DocketStead/kalends-rules`, never here.
+- **Editors follow the parser.** A new keyword is added to the grammars in [`editors/`](editors/) and to the website's copy (`layouts/_markup/render-codeblock-krl.html` in `docketstead.github.io`) in the same change; `cargo test` fails until the grammars have it (`tests/editors.rs`).
 - **Few, pinned dependencies.** Prefer the standard library and a hand-written parser. Every dependency is justified in the PR, `Cargo.lock` and `engine/uv.lock` are committed, and CI builds with `--locked`.
 
 ## Commands

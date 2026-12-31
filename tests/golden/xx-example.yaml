@@ -6,10 +6,10 @@ manifest:
   jurisdictions:
     - "XX"
   format_version: 1
-  author: "DocketLab"
+  author: "DocketStead"
   licence: "CC-BY-4.0"
   published: 2026-12-19
-  checksum: "sha256:a02e17221b68faa58ffd6c04761e4b86c09b1cc8d51434eb5e2fbeefa59ebdfe"
+  checksum: "sha256:56655878a643d2cf21af0c34c30f27bc672f93d72ad9d4eadf985cd32d32f876"
   dependencies: []
 rules:
   # rules/prosecution.krl:26, version 1

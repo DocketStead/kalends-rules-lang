@@ -5,7 +5,7 @@ edition = "2024"
 rust-version = "1.85"
 description = "Compiler for the Kalends rules language: turns practitioner-written deadline rules into Kalends rule packs"
 license = "MIT"
-repository = "https://github.com/DocketLab/kalends-rules-lang"
+repository = "https://github.com/DocketStead/kalends-rules-lang"
 publish = false
 
 [dependencies]

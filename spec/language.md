@@ -65,7 +65,7 @@ pack xx-example
   version 0.1.0
   format 1
   jurisdictions XX
-  author "DocketLab"
+  author "DocketStead"
   licence CC-BY-4.0
   published 2026-12-19
   depends on xx-calendars 1.0.0

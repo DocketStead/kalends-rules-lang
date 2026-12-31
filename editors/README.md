@@ -17,7 +17,7 @@ Fact names (triggers, anchors, acts, attributes) are left plain.
 Link the extension folder into your extensions and restart VS Code:
 
 ```
-ln -s "$PWD/editors/vscode" ~/.vscode/extensions/docketlab.krl-0.1.0
+ln -s "$PWD/editors/vscode" ~/.vscode/extensions/docketstead.krl-0.1.0
 ```
 
 (VSCodium: `~/.vscode-oss/extensions/`.) Or package it, with Node.js installed: `cd editors/vscode && npx @vscode/vsce package`, then *Extensions: Install from VSIX…*. Besides the colours, it makes `#` the comment character and sets `.krl` files to two-space indentation with spaces, UTF-8 and line feeds, as the language requires.
@@ -36,4 +36,4 @@ mkdir -p ~/.local/share/nvim/site/pack/krl/start && ln -s "$PWD/editors/vim" ~/.
 
 ## Keeping them up to date
 
-A new keyword goes into both grammars: `cargo test` reads the keywords from the parser (`tests/editors.rs`) and fails until both colour it. The DocketLab website colours rules with its own copy of these lists (`layouts/_markup/render-codeblock-krl.html` in `DocketLab.github.io`): update it in the same change.
+A new keyword goes into both grammars: `cargo test` reads the keywords from the parser (`tests/editors.rs`) and fails until both colour it. The DocketStead website colours rules with its own copy of these lists (`layouts/_markup/render-codeblock-krl.html` in `docketstead.github.io`): update it in the same change.
